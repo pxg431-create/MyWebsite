@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "cv/index.html",
+    "href": "cv/index.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download current CV"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome to my website!",
+    "section": "",
+    "text": "Welcome to my website!\nHi! I’m Paulina Gonzalez, a first-year PhD student in Epidemiology and Biostatistics at Case Western Reserve University. I graduated with High Honors from Lehigh University in May 2025 with a Bachelor of Science in Population Health and minors in Biostatistics and Probability & Statistics.\nMy work centers on population health, statistical methods, and the genetics and epigenetics of Alzheimer’s disease. I’m passionate about using rigorous, reproducible data science to address real-world public health challenges and improve health outcomes in diverse, underserved communities."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Publications and Conferences",
+    "section": "",
+    "text": "(Springer, 2025 — First Author)\n\n\n\nSpringer · Conference publication following CSCE’24 presentation.\n\n\n🔗 View Publication\n\n\nThis work, presented at CSCE’24 in Las Vegas and conducted with Prof. Gideon Gogovi, explores how handwriting analytics can support early Alzheimer’s detection.\nWe identified key handwriting-based features with strong predictive value, demonstrating handwriting’s potential as a non-invasive biomarker.\nI am proud to be the first author of this publication.\n\n\n\n\n(IET Healthcare Technology Letters - Co-Author)\n\n\n\nIET Healthcare Technology Letters · 2025\n\n\n🔗 Read the Paper\n\n\nThis publication shows how machine learning applied to handwriting tasks can support early Alzheimer’s classification.\nOur analysis highlights features such as cognitive processing speed and recall confidence that strongly contribute to model performance.\nCo-authored with Gideon Gogovi and Maeve Ho, with support from the Lehigh University College of Health.\n\n\n\n\n(Journal of Community Engagement and Scholarship — Co-Author)\n\n\n\nJournal of Community Engagement and Scholarship\n\n\n🔗 Read the Article\n\n\nCo-authored with Sofía Espinoza Hernández and Nandini Yellamelli, this article emphasizes the importance of empowering students in community-engaged initiatives.\nWe highlight strategies for fostering inclusive, asset-based learning environments and supporting long-term community impact driven by student involvement."
+  },
+  {
+    "objectID": "projects/index.html#explainable-machine-learning-based-alzheimers-disease-prediction",
+    "href": "projects/index.html#explainable-machine-learning-based-alzheimers-disease-prediction",
+    "title": "Publications and Conferences",
+    "section": "",
+    "text": "(Springer, 2025 — First Author)\n\n\n\nSpringer · Conference publication following CSCE’24 presentation.\n\n\n🔗 View Publication\n\n\nThis work, presented at CSCE’24 in Las Vegas and conducted with Prof. Gideon Gogovi, explores how handwriting analytics can support early Alzheimer’s detection.\nWe identified key handwriting-based features with strong predictive value, demonstrating handwriting’s potential as a non-invasive biomarker.\nI am proud to be the first author of this publication."
+  },
+  {
+    "objectID": "projects/index.html#writing-the-signs-an-explainable-machine-learning-approach-for-alzheimers-disease-classification-from-handwriting",
+    "href": "projects/index.html#writing-the-signs-an-explainable-machine-learning-approach-for-alzheimers-disease-classification-from-handwriting",
+    "title": "Publications and Conferences",
+    "section": "",
+    "text": "(IET Healthcare Technology Letters - Co-Author)\n\n\n\nIET Healthcare Technology Letters · 2025\n\n\n🔗 Read the Paper\n\n\nThis publication shows how machine learning applied to handwriting tasks can support early Alzheimer’s classification.\nOur analysis highlights features such as cognitive processing speed and recall confidence that strongly contribute to model performance.\nCo-authored with Gideon Gogovi and Maeve Ho, with support from the Lehigh University College of Health."
+  },
+  {
+    "objectID": "projects/index.html#faculty-driven-student-engagement-in-community-engaged-projects-an-undergraduate-perspective",
+    "href": "projects/index.html#faculty-driven-student-engagement-in-community-engaged-projects-an-undergraduate-perspective",
+    "title": "Publications and Conferences",
+    "section": "",
+    "text": "(Journal of Community Engagement and Scholarship — Co-Author)\n\n\n\nJournal of Community Engagement and Scholarship\n\n\n🔗 Read the Article\n\n\nCo-authored with Sofía Espinoza Hernández and Nandini Yellamelli, this article emphasizes the importance of empowering students in community-engaged initiatives.\nWe highlight strategies for fostering inclusive, asset-based learning environments and supporting long-term community impact driven by student involvement."
+  },
+  {
+    "objectID": "projects/index.html#annual-biomedical-research-conference-for-minoritized-scientists-abrcms-2024",
+    "href": "projects/index.html#annual-biomedical-research-conference-for-minoritized-scientists-abrcms-2024",
+    "title": "Publications and Conferences",
+    "section": "Annual Biomedical Research Conference for Minoritized Scientists (ABRCMS), 2024",
+    "text": "Annual Biomedical Research Conference for Minoritized Scientists (ABRCMS), 2024\n\n\n\nABRCMS 2024 – Poster Presentation\n\n\nTitle: Technologies for Transition: A Survey of Assistive Technologies for Individuals with Autism Spectrum Disorder (ASD) During the Transition to Adulthood\n\n\nAt ABRCMS 2024, I presented research on how assistive technologies can support adolescents and young adults with ASD as they navigate key life transitions such as higher education, employment, and independent living.\nThis work was supported by mentors including Dr. Neal Simon, Dr. Ware, Prof. Fathima Wakeel, and Prof. Vinod Namboodiri, and highlighted the importance of improving resources and systems for neurodivergent individuals while advancing diversity and inclusion in STEM."
+  },
+  {
+    "objectID": "projects/index.html#world-congress-in-computer-science-computer-engineering-applied-computing-csce24-hims24-2024",
+    "href": "projects/index.html#world-congress-in-computer-science-computer-engineering-applied-computing-csce24-hims24-2024",
+    "title": "Publications and Conferences",
+    "section": "World Congress in Computer Science, Computer Engineering, & Applied Computing (CSCE’24) – HIMS’24, 2024",
+    "text": "World Congress in Computer Science, Computer Engineering, & Applied Computing (CSCE’24) – HIMS’24, 2024\n\n\n\nCSCE’24 – 10th International Conference on Health Informatics & Medical Systems (HIMS’24)\n\n\nPresentation: Explainable Machine Learning-Based Alzheimer’s Disease Prediction\n\n\nAt CSCE’24 in Las Vegas, I presented our work on leveraging handwriting data and explainable machine learning models for early detection of Alzheimer’s disease.\nIn collaboration with Prof. Gideon Gogovi, we demonstrated how handwriting-derived features can serve as promising, non-invasive markers for early AD screening and personalized intervention strategies.\nThis research was supported by the Lehigh University College of Health and the Dean of Students, and has been published by Springer."
+  },
+  {
+    "objectID": "projects/index.html#lehigh-university-college-of-health-research-symposium-20222024-stem-si-program-2024",
+    "href": "projects/index.html#lehigh-university-college-of-health-research-symposium-20222024-stem-si-program-2024",
+    "title": "Publications and Conferences",
+    "section": "Lehigh University College of Health Research Symposium (2022–2024) & STEM-SI Program 2024",
+    "text": "Lehigh University College of Health Research Symposium (2022–2024) & STEM-SI Program 2024\n\n\n\nCollege of Health Research Symposia & STEM-SI Program\n\n\nPresentations: Assistive Technologies for ASD & Global Health/Community-Engaged Projects\n\n\nAcross multiple years (2022–2024), I presented research at the Lehigh University College of Health Research Symposium, including work on assistive technologies for individuals with ASD and community-engaged health projects.\nAs part of the STEM-SI program, I conducted a comprehensive review of assistive technologies supporting transition-age individuals with ASD and learned about the CityGuide assistive technology system, which supports indoor navigation for individuals with disabilities.\nThese experiences strengthened my interests in global health, disability, and technology-driven solutions."
+  },
+  {
+    "objectID": "projects/index.html#global-health-learning-lab-lehigh-valley-health-network-2022",
+    "href": "projects/index.html#global-health-learning-lab-lehigh-valley-health-network-2022",
+    "title": "Publications and Conferences",
+    "section": "Global Health Learning Lab, Lehigh Valley Health Network, 2022",
+    "text": "Global Health Learning Lab, Lehigh Valley Health Network, 2022\n\n\n\nGlobal Health Learning Lab – Lehigh Valley Health Network\n\n\nTopic: Healthcare Disparities and the Health System in Sierra Leone\n\n\nAs part of the Global Social Impact Fellowship (ASTIA), I contributed to a Global Health Learning Lab session for resident physicians at Lehigh Valley Health Network.\nI presented on healthcare disparities and the structure of the health system in Sierra Leone, drawing on fieldwork focused on autism screening and community perceptions of disability.\nThis work was closely linked to our efforts to develop culturally appropriate autism screening tools for West African communities."
+  },
+  {
+    "objectID": "projects/index.html#engagement-scholarship-consortium-esc-2022",
+    "href": "projects/index.html#engagement-scholarship-consortium-esc-2022",
+    "title": "Publications and Conferences",
+    "section": "Engagement Scholarship Consortium (ESC), 2022",
+    "text": "Engagement Scholarship Consortium (ESC), 2022\n\n\n\nEngagement Scholarship Consortium (ESC), 2022\n\n\nPoster Presentation: Autism Screening and Training in Africa (ASTIA)\n\n\nAt the Engagement Scholarship Consortium (ESC) 2022, I presented a poster on the Autism Screening and Training in Africa (ASTIA) project, highlighting strategies for proactive community engagement and partner involvement in research.\nOur work emphasized building sustainable, equitable partnerships, elevating local perspectives on disability, and designing tools that are both scientifically rigorous and culturally grounded."
+  },
+  {
+    "objectID": "Rotations/index.html",
+    "href": "Rotations/index.html",
+    "title": "Rotations",
+    "section": "",
+    "text": "During my PhD training at Case Western Reserve University, I have completed rotations focused on genetic epidemiology, multi-omic integration, and epigenetic aging in Alzheimer’s disease and related neurodegenerative processes."
+  },
+  {
+    "objectID": "Rotations/index.html#jonathan-l.-haines-lab",
+    "href": "Rotations/index.html#jonathan-l.-haines-lab",
+    "title": "Rotations",
+    "section": "Jonathan L. Haines Lab",
+    "text": "Jonathan L. Haines Lab\nCase Western Reserve University\nAug 2025 - Nov 2025\nFocused on genome-wide region-based prioritization of Alzheimer’s disease and related dementias (ADRD) risk loci using large-scale GWAS meta-analysis data.\n\nLed a region-based prioritization analysis of ADRD loci using Bellenguez et al. (2022).\nDefined 69 unified genomic regions (V1-V69) from 75 independent ADRD loci, capturing 1,843 protein-coding genes.\nDeveloped a gene prioritization framework integrating GWAS, functional studies, and multi-omic evidence (TWAS, PWAS, eQTL).\nIdentified 85 high-confidence genes and 422 emerging candidate genes.\nHighlighted enrichment in innate immune, microglial, and endosomal-lysosomal trafficking pathways, including SHARPIN, RBCK1, NEU1, and LRRC4B.\nIdentified high-density genomic regions requiring fine-mapping and functional validation; work was submitted to an international conference."
+  },
+  {
+    "objectID": "Rotations/index.html#fredrick-r.-schumacher-lab",
+    "href": "Rotations/index.html#fredrick-r.-schumacher-lab",
+    "title": "Rotations",
+    "section": "Fredrick R. Schumacher Lab",
+    "text": "Fredrick R. Schumacher Lab\nCase Western Reserve University\nOct 2025 - Present\nFocused on epigenetic aging, DNA methylation, and estrogen pathway biology using GTEx multi-tissue data.\n\nAnalyzing GTEx multi-tissue DNA methylation and transcriptomic datasets to study estrogen pathway genes as modulators of epigenetic aging.\nInvestigating differential methylation patterns across pre-menopause, menopause, and post-menopause stages.\nApplying epigenetic age clocks and aging biomarkers to assess whether system-wide aging measures capture tissue-specific methylation dynamics.\nContributing to ongoing work integrating epigenetic aging frameworks with tissue-resolved methylation profiles to improve inference of biological aging mechanisms."
+  },
+  {
+    "objectID": "photography/index.html",
+    "href": "photography/index.html",
+    "title": "Experience",
+    "section": "",
+    "text": "Geneva, Switzerland · February–May 2025 - Forecasted demand and identified target pricing for essential maternal health medications, including Tranexamic Acid and Misoprostol.\n- Developed a CatBoost-based machine learning pipeline to predict antibiotic prescription and delayed hospitalization using TIMCI pediatric health data.\n- Addressed extreme class imbalance and facility-level clustering, and engineered complex clinical outcome features to improve model performance."
+  },
+  {
+    "objectID": "photography/index.html#internship-experience",
+    "href": "photography/index.html#internship-experience",
+    "title": "Experience",
+    "section": "",
+    "text": "Geneva, Switzerland · February–May 2025 - Forecasted demand and identified target pricing for essential maternal health medications, including Tranexamic Acid and Misoprostol.\n- Developed a CatBoost-based machine learning pipeline to predict antibiotic prescription and delayed hospitalization using TIMCI pediatric health data.\n- Addressed extreme class imbalance and facility-level clustering, and engineered complex clinical outcome features to improve model performance."
+  },
+  {
+    "objectID": "photography/index.html#research-experience",
+    "href": "photography/index.html#research-experience",
+    "title": "Experience",
+    "section": "Research Experience",
+    "text": "Research Experience\n\nAI Research Assistant — Interpretable Machine Learning & Public Health\nBethlehem, PA · January 2024 – June 2025 - Built predictive models in Python for non-invasive Alzheimer’s detection, applying eXplainable AI (XAI) methods for model transparency and interpretability (DARWIN dataset).\n- Analyzed large-scale datasets from NACC and ADNI to identify key biomarkers and improve diagnostic tools for Alzheimer’s disease.\n\n\nQualitative Research Assistant — Center for Gender Equity\nBethlehem, PA · August 2023 – May 2025 - Co-designed the Culture and Postpartum Experiences Interview Study with Fauzia Saiyed, PhD, from proposal development through IRB approval and manuscript drafting.\n- Led participant recruitment, conducted interviews, performed transcription, and engaged in grounded theory–based analysis.\n\n\nTechnology Research Assistant — Assistive Technology for Autism / CityGuide App\nBethlehem, PA · August – December 2024 - Designed and analyzed a user satisfaction survey targeting Mobile and Pervasive Assistive Technologies (MPATs).\n- Supported pilot testing of CityGuide, a beacon-based indoor navigation system for individuals with disabilities.\n\n\nSTEM-SI Research Fellow — Lehigh University\nBethlehem, PA · May – August 2024 - Conducted a comprehensive literature review on assistive technologies supporting transition-age individuals with Autism Spectrum Disorder (ASD).\n- Gained cross-disciplinary experience in disability research, public health, and human-centered technology development.\n\n\nQuantitative Research Assistant — Pennsylvania SDOH Data Index Project\nBethlehem, PA · September 2022 – May 2023 - Developed a community-level data repository tracking infections and chronic diseases using statewide SDOH indicators.\n- Supported analyses to guide public health priorities and inform policy.\n\n\nGlobal Social Impact Fellow — Autism Screening and Training in Africa (ASTIA)\nBethlehem, PA & Sierra Leone · January – December 2022 - Co-developed the first culturally adapted autism screening tool for West Africa.\n- Conducted 140+ interviews and focus groups with caregivers, teachers, and health workers during fieldwork in Sierra Leone.\n- Managed qualitative data for meta-synthesis and manuscript preparation.\n- Presented on healthcare disparities and the Sierra Leone health system at the Global Health Learning Lab (LVHN) and Engagement Scholarship Consortium (ESC)."
+  },
+  {
+    "objectID": "photography/index.html#teaching-experience",
+    "href": "photography/index.html#teaching-experience",
+    "title": "Experience",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\nTeaching Assistant — Creative Inquiry Program, Lehigh University\nBethlehem, PA · January – December 2023 - Mentored interdisciplinary student teams working on global social impact and community-engaged projects.\n- Supported proposal writing, grant development, conference submissions, and manuscript reviews.\n- Evaluated student work related to financial planning, sustainability, and long-term project development."
+  },
+  {
+    "objectID": "photography/index.html#study-abroad",
+    "href": "photography/index.html#study-abroad",
+    "title": "Experience",
+    "section": "Study Abroad",
+    "text": "Study Abroad\n\nCIEE Summer Comparative Public Health Systems II & III\nJune – August 2023 - Studied international health systems through coursework and immersive field experiences.\n- Gained comparative insights into global health governance, health equity, and policy design."
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome to my blog! I will post comments and reflections about any readings that I have found interesting so far."
+  },
+  {
+    "objectID": "blog/index.html#posts",
+    "href": "blog/index.html#posts",
+    "title": "Blog",
+    "section": "Posts",
+    "text": "Posts\nMarch 10, 2026\nScience Beyond the Magic Number: Embracing ATOM\nFor decades, the scientific community has been restrained to an arbitrary threshold, the infamous \\(p &lt; 0.05\\) , treating it as a binary switch between discovery and failure. As I reflect on the lessons from the 2019 supplement “Statistical Inference in the 21st Century,” it is clear that this dichotomization has often hindered rather than helped scientific progress. We must acknowledge that a label of “statistical significance” adds nothing to what is already conveyed by the \\(p\\)-value itself, rather it often makes matters worse by encouraging deterministic thinking about real uncertainty. The American Statistical Association urges us to move toward a world where \\(p = 0.051\\) and \\(p = 0.049\\) are no longer treated as categorically different results.\nThe most meaningful framework for this transition is the “ATOM” principle: Accept uncertainty, be Thoughtful, Open, and Modest. Accepting uncertainty is not a sign of weakness but a prompt to seek better measures, more sensitive designs, and larger samples to increase the rigor of our research. Being thoughtful means focusing on the size and practical importance of an effect rather than just its “significance”. As statisticians have noted, a significant effect is not necessarily an interesting one, especially in large samples where even tiny, clinically irrelevant effects can pass the threshold.\nOpenness and modesty are equally important, requiring researchers to report all of their analyses and to avoid concluding anything from a single study with unwarranted certainty. We must be wary of “researcher degrees of freedom”, the many small decisions about data exclusion or variable transformation that can be manipulated, often unconsciously, to find significance where only noise exists. The “garden of forking paths” reminds us that even with good intentions, our results can be contingent on data-driven choices that were not pre-specified. Ultimately, the goal of a modern scientist is to communicate clearly and honestly, recognizing that one study is rarely definitive and that replication is the true “march of science”. This shift from chasing “magic numbers” to embracing the variation inherent in data is the most valuable lesson I have taken from this course.\nSources:\nMoving to a World Beyond p &lt; 0.05\nHow to be a Modern Scientist"
+  }
+]
